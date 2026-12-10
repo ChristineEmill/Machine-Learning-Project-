@@ -1,6 +1,3 @@
-# Text cleaning and preprocessing functions (same as notebook 01).
-# Used by the GUI to process a new message before prediction.
-
 import html
 import re
 
