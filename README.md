@@ -14,7 +14,6 @@ This project focuses on applying Machine Learning techniques to three different 
 - `Part_B_Images/`: Image preprocessing and classification.
 - `Part_C_Text/`: Text preprocessing and classification.
 - `GUI/`: Graphical User Interface.
-- `Bonus/`: Additional machine learning implementations.
 - `Report/`: Project documentation and final report.
 
 ## Team Members
