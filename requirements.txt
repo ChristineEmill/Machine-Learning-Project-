@@ -2,9 +2,10 @@ numpy
 pandas
 matplotlib
 seaborn
-scikit-learn
-jupyter
-notebook
-Pillow
-opencv-python
+pillow
+scikit-learn==1.10.0
+scikit-image
 nltk
+joblib
+jupyter
+streamlit
